@@ -105,7 +105,7 @@ Modern, production-grade stack:
 
 ## Built By
 
-[**MACROBAY**](https://macrobay.kr) — Solo systems studio.
+[**MACROBAY**](https://work.macrobay.kr) — Solo systems studio.
 AI integration · RAG pipelines · Production-grade backends.
 
 [**JuneBay**](https://github.com/JuneBay) on GitHub.
